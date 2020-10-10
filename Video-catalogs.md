@@ -7,13 +7,13 @@
 ## Resolutions and quality levels
 
 * Resolution
-  * 1080p (2K)
-  * 4K
+  * 1080p (2K, `1920x1080`)
+  * 4K (`3840x2160`)
 * Color space
-  * SDR
-  * HDR
+  * SDR (`hvc1` codec for HEVC videos)
+  * HDR (`dvh1` codec for HEVC videos, Dolby Vision)
 * Codecs
-  * HEVC
+  * HEVC (`hvc1` and `dvh1`)
   * H264 (?)
 
 ## Video details
