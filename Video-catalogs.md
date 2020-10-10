@@ -38,6 +38,8 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'RS_A008_C010_SDR_20191218_SDR_2K_HEVC.m
       encoder         : H.265
 ```
 
+On Philips 6000 series TV with Android 8: plays correctly.
+
 ### 1080p HDR
 
 ```console
@@ -55,6 +57,12 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'RS_A008_C010_HDR_20191218_HDR_2K_HEVC.m
       handler_name    : Core Media Video
       encoder         : H.265
 ```
+
+On Philips 6000 series TV with Android 8:
+* built-in player: says unsupported format
+* VLC: plays in wrong colors (like on VLC on Ubuntu 20.04)
+* MX player: plays in wrong colors (like VLC)
+* KODI: plays chaotic colored squares
 
 ### 4K
 
@@ -74,6 +82,8 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'RS_A008_C010_SDR_20191218_SDR_4K_HEVC.m
       encoder         : H.265
 ```
 
+On Philips 6000 series TV with Android 8: plays correctly, the visual quality is better than with 1080p.
+
 ### 4K HDR
 
 ```console
@@ -91,3 +101,7 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'RS_A008_C010_HDR_20191218_HDR_4K_HEVC.m
       handler_name    : Core Media Video
       encoder         : H.265
 ```
+
+On Philips 6000 series TV with Android 8:
+* built-in player: says unsupported format
+* VLC: plays in wrong colors (like on VLC on Ubuntu 20.04)
