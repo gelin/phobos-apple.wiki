@@ -3,6 +3,7 @@
 * https://docs.google.com/spreadsheets/d/1bboTohF06r-fafrImTExAPqM9m6h2m2lgJyAkQuYVJI/edit?usp=sharing
 * https://ahaan.co.uk/article/top_stories/two-ways-apple-tv-screensaver-on-android-tv
 * https://bzamayo.com/watch-all-the-apple-tv-aerial-video-screensavers
+  * https://bzamayo.com/extras/apple-tv-screensavers.json
 
 ## Resolutions and quality levels
 
@@ -14,11 +15,29 @@
   * HDR (`dvh1` codec for HEVC videos, Dolby Vision)
 * Codecs
   * HEVC (`hvc1` and `dvh1`)
-  * H264 (?)
+  * H264 (`avc1`)
 
 ## Video details
 
 Video: "Red Sea Coral"
+
+### 1080p H.264
+
+```console
+$ ffprobe -hide_banner RS_A008_C010_SDR_20191218_SDR_2K_AVC.mov
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'RS_A008_C010_SDR_20191218_SDR_2K_AVC.mov':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 0
+    compatible_brands: qt  
+    creation_time   : 2019-12-19T05:07:53.000000Z
+  Duration: 00:04:01.04, start: 0.000000, bitrate: 10074 kb/s
+    Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709), 1920x1080 [SAR 1:1 DAR 16:9], 10071 kb/s, 29.97 fps, 29.97 tbr, 30k tbn, 60k tbc (default)
+    Metadata:
+      creation_time   : 2019-12-19T05:07:53.000000Z
+      handler_name    : Core Media Video
+      encoder         : H.264
+```
 
 ### 1080p
 
