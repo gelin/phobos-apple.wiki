@@ -38,7 +38,9 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'RS_A008_C010_SDR_20191218_SDR_2K_HEVC.m
       encoder         : H.265
 ```
 
-On Philips 6000 series TV with Android 8: plays correctly.
+* On Philips 6000 series TV with Android 8: plays correctly.
+* On Nokia 5.3 (Android 10): plays correctly.
+* On Sony Xperia Tablet Z3 Compact (SGP611, Android 6): HEVC codec is not supported.
 
 ### 1080p HDR
 
